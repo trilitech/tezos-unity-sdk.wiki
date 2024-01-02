@@ -4,7 +4,7 @@
 
 ***
 
-[Documentation](https://docs.tezos.com) • [GitHub](https://github.com/trilitech/tezos-unity-sdk/) • [Discord](https://discord.com/tezos) • [Contact Us](https://discord.com/tezos)
+> [Documentation](https://docs.tezos.com) • [GitHub](https://github.com/trilitech/tezos-unity-sdk/) • [Discord](https://discord.com/tezos) • [Contact Us](https://discord.com/tezos)
 
 ***
 
@@ -52,9 +52,9 @@ Leverage the energy efficiency, low transaction fees, decentralized governance, 
 
 ## Explore Tezos and the Future of Gaming:
 
-[What is Tezos?](https://tezos.com/)
-[Tezos Upgrades and Innovations](https://tezos.com/upgrades/)
-[Governance on Tezos](https://tezos.com/governance/)
-[Tezos Developer Portal](https://tezos.com/developers/)
-[Energy Efficiency and Tezos](https://tezos.com/carbon/)
-👋🏻 [Join our Discord](https://discord.com/invite/yXaPy6s5Nr)
+> * [What is Tezos?](https://tezos.com/)
+> * [Tezos Upgrades and Innovations](https://tezos.com/upgrades/)
+> * [Governance on Tezos](https://tezos.com/governance/)
+> * [Tezos Developer Portal](https://tezos.com/developers/)
+> * [Energy Efficiency and Tezos](https://tezos.com/carbon/)
+> * [Join our Discord](https://discord.com/invite/yXaPy6s5Nr)
